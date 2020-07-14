@@ -33,6 +33,8 @@ If the connection is successful and the response is a valid WMS payload, the WMS
 #### Add layers to map
 The user selects the layers to add to the map and clicks ***Add to Map***. The layers get added to the map as an `esri/layers/WMSLayer`
 
+![Connection View success UI](https://idt-dev.s3.amazonaws.com/View2_success.png)
+
 ### Connect to Canvas Route
 
 The query parameters to access the canvas with a service have to be updated to enable using service that is either an Esri Image Service Layer or a WMS Service. One more parameter will be added, `type` that is either `wms` for a WMS service or `image` for an Esri Image Service. Then for an Image Service, a `rasterIds` parameter can be added that is a comma delimited list of numbers. For WMS, a `layerNames` property can be added that is a comma delimited list of WMS sublayer names. 
