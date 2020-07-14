@@ -14,10 +14,19 @@ The service used for development and for samples is https://ows.terrestris.de/os
 
 ### Component Overview
 
-The workflow for adding layers:
-
 #### Initial View
 
+User enters the url to the service. No query parameters are included. Then they click the ***Connect*** button. An attempt is made to connect to the service to get the Capabilities
 
+#### Connection Status View
+
+##### Failure to connect
+If a connection could not be made or if the response is not a valid WMS payload, an error is shown
+
+##### Connection success
+If the connection is successful and the response is a valid WMS payload, the WMS sublayers get displayed in a list with checkboxes and a ***Add To Map*** button is displayed.
+
+#### Add layers to map
+The user selects the layers to add to the map and clicks ***Add to Map***. The layers get added to the map as an `esri/layers/WMSLayer`
 
 
