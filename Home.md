@@ -28,10 +28,12 @@ If a connection could not be made or if the response is not a valid WMS payload,
 ![Connection View failure UI](https://idt-dev.s3.amazonaws.com/View2_fail.png)
 
 ##### Connection success
-If the connection is successful and the response is a valid WMS payload, the WMS sublayers get displayed in a list with checkboxes and a ***Add To Map*** button is displayed.
+If the connection is successful and the response is a valid WMS payload, the WMS sublayers get displayed in a list with checkboxes and a ***Connect to Canvas*** button is displayed.
 
-#### Add layers to map
-The user selects the layers to add to the map and clicks ***Add to Map***. The layers get added to the map as an `esri/layers/WMSLayer`
+![Connection View success UI](https://idt-dev.s3.amazonaws.com/View2_successful.png)
+
+#### Connect to Canvas
+The user selects the layers to add to the map and clicks ***Connect to Canvas***. The route is set to access the canvas with the selected sublayers
 
 ### Connect to Canvas Route
 
