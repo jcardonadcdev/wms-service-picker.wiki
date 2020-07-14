@@ -30,8 +30,6 @@ If a connection could not be made or if the response is not a valid WMS payload,
 ##### Connection success
 If the connection is successful and the response is a valid WMS payload, the WMS sublayers get displayed in a list with checkboxes and a ***Add To Map*** button is displayed.
 
-![Connection View success UI](https://idt-dev.s3.amazonaws.com/View2_success.png)
-
 #### Add layers to map
 The user selects the layers to add to the map and clicks ***Add to Map***. The layers get added to the map as an `esri/layers/WMSLayer`
 
