@@ -35,4 +35,14 @@ If the connection is successful and the response is a valid WMS payload, the WMS
 #### Add layers to map
 The user selects the layers to add to the map and clicks ***Add to Map***. The layers get added to the map as an `esri/layers/WMSLayer`
 
+### Connect to Canvas Route
 
+The query parameters to access the canvas with a service have to be updated to enable using service that is either an Esri Image Service Layer or a WMS Service. One more parameter will be added, `type` that is either `wms` for a WMS service or `image` for an Esri Image Service. 
+
+##### Connect to Canvas using Esri Image Service
+* Using service alone - `app.html#/canvas/service?serviceUrl=<service url>&type=image` 
+* Using service and subset of rasters- `app.html#/canvas/service?serviceUrl=<service url>&type=image&rasterIds=2,7`
+
+##### Connect to Canvas using WMS Service
+* Using service alone - `app.html#/canvas/service?serviceUrl=<service url>&type=wms` 
+* Using service and subset of layers - `app.html#/canvas/service?serviceUrl=<service url>&type=wms&layerIds=2,7`
